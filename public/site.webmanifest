@@ -1,0 +1,21 @@
+{
+  "name": "Vedant Kherade — Full Stack Developer",
+  "short_name": "vedant.dev",
+  "description": "Portfolio of Vedant Kherade, a Full Stack Developer building responsive web applications and scalable backend systems.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090C18",
+  "theme_color": "#5B3DF5",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/og-image.png",
+      "sizes": "1200x630",
+      "type": "image/png"
+    }
+  ]
+}
