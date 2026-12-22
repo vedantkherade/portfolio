@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Replace YOUR_DEPLOYED_URL with your live Vercel/Netlify/custom domain after deploying
-Sitemap: https://YOUR_DEPLOYED_URL/sitemap.xml
+Sitemap: https://vedantkherade.vercel.app/sitemap.xml
