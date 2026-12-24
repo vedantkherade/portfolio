@@ -264,7 +264,7 @@ export default function Hero({ splashDone = true, onOpenResume }) {
 
           {/* Main Heading with Word Entrance */}
           <h1
-            className="mt-5 sm:mt-6 mb-5 sm:mb-6 font-display text-[clamp(28px,7.2vw,96px)] font-extrabold leading-[1.02] sm:leading-[0.98] tracking-[-0.04em] text-[var(--ink)] max-w-[14ch] break-words"
+            className="mt-5 sm:mt-6 mb-5 sm:mb-6 font-display text-[clamp(32px,10vw,96px)] font-extrabold leading-[1.03] sm:leading-[0.98] tracking-[-0.045em] sm:tracking-[-0.04em] text-[var(--ink)] max-w-[14ch] break-words"
             aria-label="Full Stack Developer, Building Digital Experiences."
           >
             {words.map((word, idx) => (
