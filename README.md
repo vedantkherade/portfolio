@@ -8,8 +8,6 @@
 [![GitHub](https://img.shields.io/badge/GitHub-vedantkherade-0B0F1F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vedantkherade)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-vedantkherade-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vedantkherade/)
 
-![Portfolio Preview](./public/og-image.png)
-
 </div>
 
 ---
